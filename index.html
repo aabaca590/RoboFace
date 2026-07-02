@@ -71,13 +71,6 @@
             margin-top: 20px;
             border-radius: 0 8px 8px 0;
         }
-        .warning-box {
-            background-color: #fffcf0;
-            border-left: 4px solid #f39c12;
-            padding: 15px;
-            margin: 20px 0;
-            border-radius: 0 8px 8px 0;
-        }
         @media (max-width: 600px) {
             .container {
                 padding: 25px 15px;
@@ -129,7 +122,6 @@
         <h3>1.3 Locally Stored User Settings</h3>
         <p>The app stores certain configuration files directly on your device's local storage (LocalStorage / Secure App Storage):
             <ul>
-                <li>Your Google Gemini API Key (if provided manually).</li>
                 <li>Your custom character profiles (name, selected voice, behavioral characteristics).</li>
                 <li>App state settings (e.g., remembered character preferences).</li>
             </ul>
@@ -148,26 +140,16 @@
         <p>You can manage or opt-out of personalized advertising directly through your Android device settings: <em>Settings &gt; Google &gt; Ads &gt; Opt out of Ads Personalization</em>.</p>
         <p>For more information, please read <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google's Advertising Policies and Privacy Terms</a>.</p>
 
-        <div class="warning-box">
-            <strong>1.5 Google Gemini API Data Policies & User API Keys Disclaimer</strong><br>
-            Because RoboFace requires you to input your own Google Gemini API key, your data interactions are governed directly by Google's API Developer Terms:
-            <ul>
-                <li><strong>Free-Tier Keys:</strong> If you use a Free Tier developer API key, Google's terms specify that they may retain and review prompts, inputs, and outputs via human reviewers to improve Google products. <strong>Do not share sensitive, private, or personally identifiable information in your conversations if using a Free Tier key.</strong></li>
-                <li><strong>Paid-Tier Keys:</strong> If you use a paid Pay-As-You-Go API key from a Google Cloud billing account, Google does not use your prompts or outputs for model training or human review.</li>
-            </ul>
-            For more details, review the <a href="https://ai.google.dev/terms" target="_blank" rel="noopener noreferrer">Google Gemini API Terms of Service</a>.
-        </div>
-
-        <h3>1.6 Children's Privacy (COPPA & GDPR Compliance)</h3>
+        <h3>1.5 Children's Privacy (COPPA & GDPR Compliance)</h3>
         <p>RoboFace does not knowingly collect, request, or target personal information from children under the age of 13 (or under 16 in the EEA). If you believe a child has provided personal information to us, please contact us immediately so we can remove it from our logs.</p>
 
-        <h3>1.7 No Account Creation / No Personally Identifiable Information (PII)</h3>
+        <h3>1.6 No Account Creation / No Personally Identifiable Information (PII)</h3>
         <p>RoboFace values your privacy and operates on a zero-account model. The app does not require account registration, social media logins, email addresses, phone numbers, or passwords. We do not maintain any user database containing your identity.</p>
 
-        <h3>1.8 No Sale of Personal Data (CCPA Compliance)</h3>
-        <p>We do not sell, rent, trade, or share your personal information. Your voice audio is processed ephemerally, and your API keys and custom character configurations are kept strictly local to your device.</p>
+        <h3>1.7 No Sale of Personal Data (CCPA Compliance)</h3>
+        <p>We do not sell, rent, trade, or share your personal information. Your voice audio is processed ephemerally, and your custom character configurations are kept strictly local to your device.</p>
 
-        <h3>1.9 GDPR & CCPA Rights</h3>
+        <h3>1.8 GDPR & CCPA Rights</h3>
         <p>Depending on your location, you hold legal rights regarding your data, including:</p>
         <ul>
             <li><strong>Right to Deletion:</strong> You can wipe all local storage data immediately by clearing the app data in Android settings or uninstalling the app.</li>
@@ -189,15 +171,7 @@
         <h3>2.1 Acceptance of Terms</h3>
         <p>By downloading, installing, or using the RoboFace application, you agree to be bound by these Terms & Conditions. If you do not agree, you must immediately uninstall and discontinue use of the app.</p>
 
-        <h3>2.2 Google Gemini API Keys & Cost Responsibility</h3>
-        <p>To access the AI capabilities of RoboFace, you must provide your own Google Gemini API key. You are solely responsible for:</p>
-        <ul>
-            <li>Acquiring a valid key through Google AI Studio / Google Cloud Console.</li>
-            <li>Securing your key. If you lose or expose your key, you are liable for all usage costs.</li>
-            <li>Any fees, rate limit blocks, or quota charges billed by Google under your account.</li>
-        </ul>
-
-        <h3>2.3 Content Accuracy & AI Disclaimer</h3>
+        <h3>2.2 Content Accuracy & AI Disclaimer</h3>
         <p>RoboFace is an Entertainment tool powered by generative artificial intelligence. You acknowledge that:
             <ul>
                 <li>The robot personalities, dialogs, and voices are generated dynamically.</li>
@@ -207,16 +181,16 @@
             </ul>
         </p>
 
-        <h3>2.4 Acceptable Use</h3>
+        <h3>2.3 Acceptable Use</h3>
         <p>You agree not to use the app to generate or transmit content that is illegal, abusive, defamatory, harassing, or violating third-party intellectual property. You must not attempt to bypass safety filters or jailbreak the robot models.</p>
 
-        <h3>2.5 AdMob Fraud Prevention</h3>
+        <h3>2.4 AdMob Fraud Prevention</h3>
         <p>You must not perform fraudulent clicks, use automated bots, or artificially inflate ad views within RoboFace. Doing so will result in immediate termination of access.</p>
 
-        <h3>2.6 Indemnification & Limitation of Liability</h3>
+        <h3>2.5 Indemnification & Limitation of Liability</h3>
         <p>To the maximum extent permitted by law, PurpleBox Technologies Pvt. Ltd., its directors, and employees shall not be liable for any direct, indirect, incidental, or consequential damages resulting from your use of the application. The app is provided 'AS-IS' and 'AS-AVAILABLE' without any warranties.</p>
 
-        <h3>2.7 Governing Law</h3>
+        <h3>2.6 Governing Law</h3>
         <p>These Terms shall be governed by and construed in accordance with the laws of India, without regard to conflicts of law principles. Any legal dispute shall be subject to the exclusive jurisdiction of the courts in Pune, India.</p>
 
         <hr>
@@ -229,7 +203,7 @@
         <p>All captured audio data is strictly ephemeral and is processed in-memory for the duration of the WebSocket transmission. Once Google Gemini finishes returning a response, all audio data segments are permanently deleted from system memory. No audio logs are retained on our servers.</p>
 
         <h3>3.2 Local App Data Retention</h3>
-        <p>All user configurations (such as saved custom characters, app settings, and Gemini API keys) are retained locally on your device indefinitely. This data is not backed up on our servers.</p>
+        <p>All user configurations (such as saved custom characters and app settings) are retained locally on your device indefinitely. This data is not backed up on our servers.</p>
 
         <h3>3.3 Deletion Instructions</h3>
         <p>You have full, permanent control to delete your stored information:</p>
