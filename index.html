@@ -71,6 +71,13 @@
             margin-top: 20px;
             border-radius: 0 8px 8px 0;
         }
+        .warning-box {
+            background-color: #fffcf0;
+            border-left: 4px solid #f39c12;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
         @media (max-width: 600px) {
             .container {
                 padding: 25px 15px;
@@ -105,10 +112,18 @@
         <p>At RoboFace, we are committed to protecting your privacy. This Privacy Policy outlines what information we collect, how it is used, and the measures we take to safeguard your data in compliance with Google Play Store Developer Policies, the General Data Protection Regulation (GDPR), and the California Consumer Privacy Act (CCPA).</p>
 
         <h3>1.2 Audio & Voice Data Processing</h3>
-        <p>RoboFace features real-time conversational AI voice interactions. To enable this, the app requires microphone permission (<code>RECORD_AUDIO</code>).</p>
+        <p>RoboFace features real-time conversational AI voice interactions. To enable this, the app requires microphone permission.</p>
         <ul>
             <li><strong>Transmission Only:</strong> Your audio is captured and streamed in real-time via Secure WebSockets (TLS-encrypted) to our WebSocket server, which forwards it directly to Google Gemini API for processing.</li>
             <li><strong>No Storage:</strong> Audio data is strictly ephemeral. It is processed in-memory and immediately discarded after the stream completes. We do not save, record, share, or store your voice audio files on your device or our servers.</li>
+        </ul>
+
+        <h3>1.2.1 Android System Permissions Used</h3>
+        <p>To provide its core functionality, RoboFace requests the following permissions on your device:</p>
+        <ul>
+            <li><strong><code>android.permission.RECORD_AUDIO</code>:</strong> Required to capture voice inputs via your microphone for real-time speech processing and conversation with the AI.</li>
+            <li><strong><code>android.permission.INTERNET</code>:</strong> Required to establish a secure connection with our WebSocket server, query Google Gemini APIs, and fetch Google AdMob advertisements.</li>
+            <li><strong><code>android.permission.MODIFY_AUDIO_SETTINGS</code>:</strong> Required to optimize voice output playback volume and audio routing (e.g. speakerphone/headphones) for character voice output.</li>
         </ul>
 
         <h3>1.3 Locally Stored User Settings</h3>
@@ -133,10 +148,26 @@
         <p>You can manage or opt-out of personalized advertising directly through your Android device settings: <em>Settings &gt; Google &gt; Ads &gt; Opt out of Ads Personalization</em>.</p>
         <p>For more information, please read <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google's Advertising Policies and Privacy Terms</a>.</p>
 
-        <h3>1.5 Children's Privacy (COPPA & GDPR Compliance)</h3>
-        <p>RoboFace does not knowingly collect or target personal information from children under the age of 13 (or under 16 in the EEA). If you believe a child has provided personal information to us, please contact us immediately so we can remove it from our logs.</p>
+        <div class="warning-box">
+            <strong>1.5 Google Gemini API Data Policies & User API Keys Disclaimer</strong><br>
+            Because RoboFace requires you to input your own Google Gemini API key, your data interactions are governed directly by Google's API Developer Terms:
+            <ul>
+                <li><strong>Free-Tier Keys:</strong> If you use a Free Tier developer API key, Google's terms specify that they may retain and review prompts, inputs, and outputs via human reviewers to improve Google products. <strong>Do not share sensitive, private, or personally identifiable information in your conversations if using a Free Tier key.</strong></li>
+                <li><strong>Paid-Tier Keys:</strong> If you use a paid Pay-As-You-Go API key from a Google Cloud billing account, Google does not use your prompts or outputs for model training or human review.</li>
+            </ul>
+            For more details, review the <a href="https://ai.google.dev/terms" target="_blank" rel="noopener noreferrer">Google Gemini API Terms of Service</a>.
+        </div>
 
-        <h3>1.6 GDPR & CCPA Rights</h3>
+        <h3>1.6 Children's Privacy (COPPA & GDPR Compliance)</h3>
+        <p>RoboFace does not knowingly collect, request, or target personal information from children under the age of 13 (or under 16 in the EEA). If you believe a child has provided personal information to us, please contact us immediately so we can remove it from our logs.</p>
+
+        <h3>1.7 No Account Creation / No Personally Identifiable Information (PII)</h3>
+        <p>RoboFace values your privacy and operates on a zero-account model. The app does not require account registration, social media logins, email addresses, phone numbers, or passwords. We do not maintain any user database containing your identity.</p>
+
+        <h3>1.8 No Sale of Personal Data (CCPA Compliance)</h3>
+        <p>We do not sell, rent, trade, or share your personal information. Your voice audio is processed ephemerally, and your API keys and custom character configurations are kept strictly local to your device.</p>
+
+        <h3>1.9 GDPR & CCPA Rights</h3>
         <p>Depending on your location, you hold legal rights regarding your data, including:</p>
         <ul>
             <li><strong>Right to Deletion:</strong> You can wipe all local storage data immediately by clearing the app data in Android settings or uninstalling the app.</li>
