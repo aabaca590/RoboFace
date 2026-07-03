@@ -4,98 +4,257 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>RoboFace - Privacy Policy, Terms & Data Retention Agreement</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
+        :root {
+            --bg-primary: #f8fafc;
+            --bg-secondary: #ffffff;
+            --text-primary: #0f172a;
+            --text-secondary: #475569;
+            --accent-color: #009e86;
+            --accent-light: #e6f6f4;
+            --card-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.04), 0 1px 3px 0 rgba(15, 23, 42, 0.02);
+            --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            max-width: 800px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Sticky Navbar */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(15, 23, 42, 0.05);
+            transition: var(--transition-smooth);
+        }
+
+        .nav-container {
+            max-width: 1100px;
             margin: 0 auto;
-            padding: 30px 20px;
-            background-color: #f4f6f8;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
         }
-        .container {
-            background-color: #fff;
-            padding: 45px;
-            border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+
+        .logo {
+            font-family: 'Outfit', sans-serif;
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--text-primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
         }
+
+        .logo-dot {
+            width: 8px;
+            height: 8px;
+            background-color: var(--accent-color);
+            border-radius: 50%;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-secondary);
+            font-weight: 550;
+            font-size: 15px;
+            transition: var(--transition-smooth);
+            position: relative;
+            padding: 5px 0;
+        }
+
+        nav a:hover, nav a.active {
+            color: var(--accent-color);
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--accent-color);
+            transition: var(--transition-smooth);
+        }
+
+        nav a:hover::after, nav a.active::after {
+            width: 100%;
+        }
+
+        .btn-contact {
+            background-color: var(--accent-color);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            box-shadow: 0 4px 14px rgba(0, 158, 134, 0.2);
+            transition: var(--transition-smooth);
+        }
+
+        .btn-contact:hover {
+            background-color: #008772;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 158, 134, 0.3);
+            color: white;
+        }
+
+        /* Content Container */
+        .content-container {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 50px;
+            background-color: var(--bg-secondary);
+            border-radius: 24px;
+            box-shadow: var(--card-shadow);
+            border: 1px solid rgba(15, 23, 42, 0.02);
+        }
+
         h1 {
-            color: #1a1a1a;
-            border-bottom: 3px solid #009e86;
-            padding-bottom: 12px;
-            margin-bottom: 30px;
-            font-size: 28px;
+            font-family: 'Outfit', sans-serif;
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin-bottom: 10px;
         }
+
+        .intro-text {
+            color: var(--text-secondary);
+            font-size: 16px;
+            margin-bottom: 30px;
+        }
+
         h2 {
-            color: #009e86;
+            font-family: 'Outfit', sans-serif;
+            color: var(--accent-color);
             margin-top: 45px;
-            border-bottom: 1px solid #ddd;
+            margin-bottom: 20px;
+            border-bottom: 1px solid rgba(15, 23, 42, 0.05);
             padding-bottom: 8px;
             font-size: 22px;
         }
+
         h3 {
-            color: #2c3e50;
+            font-family: 'Outfit', sans-serif;
+            color: var(--text-primary);
             margin-top: 25px;
+            margin-bottom: 10px;
             font-size: 16px;
+            font-weight: 600;
         }
+
         p, li {
             margin-bottom: 15px;
-            color: #555;
+            color: var(--text-secondary);
+            font-size: 15px;
         }
+
         ul {
             padding-left: 20px;
             margin-bottom: 20px;
         }
+
         .date {
             color: #888;
             font-style: italic;
-            margin-bottom: 35px;
+            margin-bottom: 30px;
             display: block;
+            font-size: 14px;
         }
-        hr {
-            border: 0;
-            border-top: 1px solid #eee;
-            margin: 50px 0;
-        }
-        .footer {
-            text-align: center;
-            margin-top: 50px;
-            color: #888;
-            font-size: 13px;
-        }
+
         .contact-box {
-            background-color: #f8f9fa;
-            border-left: 4px solid #009e86;
-            padding: 15px;
+            background-color: var(--accent-light);
+            border-left: 4px solid var(--accent-color);
+            padding: 20px;
             margin-top: 20px;
-            border-radius: 0 8px 8px 0;
+            border-radius: 0 12px 12px 0;
         }
+
+        .contact-box a {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-box a:hover {
+            color: #008772;
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--bg-secondary);
+            border-top: 1px solid rgba(15, 23, 42, 0.05);
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        footer p {
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+
+        /* Responsive */
         @media (max-width: 600px) {
-            .container {
-                padding: 25px 15px;
+            .content-container {
+                padding: 30px 20px;
+                margin: 20px 10px;
             }
-            h1 { font-size: 24px; }
+            h1 { font-size: 26px; }
             h2 { font-size: 18px; }
         }
     </style>
 </head>
 <body>
 
-    <div class="container">
-        <h1>RoboFace Legal Agreements</h1>
-        <p>This page contains the official Privacy Policy, Terms & Conditions, and Data Retention Policy for the <strong>RoboFace</strong> mobile application, operated by <strong>PurpleBox Technologies Pvt. Ltd.</strong></p>
-        
-        <nav style="background: #f8f9fa; padding: 15px; border-radius: 8px; margin-bottom: 30px;">
-            <strong style="color: #2c3e50;">Quick Navigation:</strong>
-            <ul style="margin: 5px 0 0 0; padding-left: 20px; display: flex; flex-direction: column; gap: 5px;">
-                <li><a href="#privacy-policy" style="color: #009e86; text-decoration: none; font-weight: 500;">1. Privacy Policy</a></li>
-                <li><a href="#terms-conditions" style="color: #009e86; text-decoration: none; font-weight: 500;">2. Terms & Conditions</a></li>
-                <li><a href="#data-retention" style="color: #009e86; text-decoration: none; font-weight: 500;">3. Data Retention Policy</a></li>
-            </ul>
-        </nav>
+    <!-- Translucent Header -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span>Aabaca</span><span class="logo-dot"></span>
+            </a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="index.html#expertise">Expertise</a>
+                <a href="index.html#featured">Featured Project</a>
+                <a href="privacy.html" class="active">Privacy Policy</a>
+                <a href="mailto:aabaca590@gmail.com" class="btn-contact">Email Me</a>
+            </nav>
+        </div>
+    </header>
 
-        <hr>
+    <!-- Main Content Container -->
+    <main class="content-container">
+        <h1>RoboFace Legal Agreements</h1>
+        <p class="intro-text">This page contains the official Privacy Policy, Terms & Conditions, and Data Retention Policy for the <strong>RoboFace</strong> mobile application, operated by <strong>PurpleBox Technologies Pvt. Ltd.</strong></p>
 
         <!-- PRIVACY POLICY -->
         <h2 id="privacy-policy">1. Privacy Policy</h2>
@@ -120,13 +279,12 @@
         </ul>
 
         <h3>1.3 Locally Stored User Settings</h3>
-        <p>The app stores certain configuration files directly on your device's local storage (LocalStorage / Secure App Storage):
-            <ul>
-                <li>Your custom character profiles (name, selected voice, behavioral characteristics).</li>
-                <li>App state settings (e.g., remembered character preferences).</li>
-            </ul>
-            This data remains entirely local to your device and is never sent to our servers.
-        </p>
+        <p>The app stores certain configuration files directly on your device's local storage (LocalStorage / Secure App Storage):</p>
+        <ul>
+            <li>Your custom character profiles (name, selected voice, behavioral characteristics).</li>
+            <li>App state settings (e.g., remembered character preferences).</li>
+        </ul>
+        <p>This data remains entirely local to your device and is never sent to our servers.</p>
 
         <h3>1.4 Google AdMob & Third-Party Advertising</h3>
         <p>RoboFace displays third-party advertisements using the Google AdMob SDK. AdMob automatically collects certain device and diagnostics data to serve personalized and non-personalized ads, perform analytics, and detect fraudulent activity.</p>
@@ -159,7 +317,7 @@
         <div class="contact-box">
             <strong>Privacy Support:</strong><br>
             For privacy inquiries, please contact: <strong>PurpleBox Technologies Pvt. Ltd.</strong><br>
-            Email: <a href="mailto:support@purpleboxtech.com" style="color: #009e86;">support@purpleboxtech.com</a>
+            Email: <a href="mailto:support@purpleboxtech.com">support@purpleboxtech.com</a>
         </div>
 
         <hr>
@@ -172,14 +330,13 @@
         <p>By downloading, installing, or using the RoboFace application, you agree to be bound by these Terms & Conditions. If you do not agree, you must immediately uninstall and discontinue use of the app.</p>
 
         <h3>2.2 Content Accuracy & AI Disclaimer</h3>
-        <p>RoboFace is an Entertainment tool powered by generative artificial intelligence. You acknowledge that:
-            <ul>
-                <li>The robot personalities, dialogs, and voices are generated dynamically.</li>
-                <li>Responses may occasionally be inaccurate, offensive, biased, or incomplete.</li>
-                <li>The AI does not represent the views of PurpleBox Technologies Pvt. Ltd.</li>
-                <li>The app's conversational content must <strong>never</strong> be relied upon as professional medical, legal, financial, or safety advice.</li>
-            </ul>
-        </p>
+        <p>RoboFace is an Entertainment tool powered by generative artificial intelligence. You acknowledge that:</p>
+        <ul>
+            <li>The robot personalities, dialogs, and voices are generated dynamically.</li>
+            <li>Responses may occasionally be inaccurate, offensive, biased, or incomplete.</li>
+            <li>The AI does not represent the views of PurpleBox Technologies Pvt. Ltd.</li>
+            <li>The app's conversational content must <strong>never</strong> be relied upon as professional medical, legal, financial, or safety advice.</li>
+        </ul>
 
         <h3>2.3 Acceptable Use</h3>
         <p>You agree not to use the app to generate or transmit content that is illegal, abusive, defamatory, harassing, or violating third-party intellectual property. You must not attempt to bypass safety filters or jailbreak the robot models.</p>
@@ -211,11 +368,12 @@
             <li><strong>Clear App Data:</strong> Open Android Settings &gt; Apps &gt; RoboFace &gt; Storage &gt; <em>Clear Data</em>. This wipes all configurations and resets the app state.</li>
             <li><strong>Uninstalling the App:</strong> Uninstalling the application automatically deletes all local storage data associated with the app from the device.</li>
         </ul>
+    </main>
 
-        <div class="footer">
-            &copy; 2026, PurpleBox Technologies Pvt. Ltd. All rights reserved.
-        </div>
-    </div>
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Aabaca. All rights reserved. Managed by PurpleBox Technologies Pvt. Ltd.</p>
+    </footer>
 
 </body>
 </html>

@@ -3,219 +3,661 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RoboFace - Privacy Policy, Terms & Data Retention Agreement</title>
+    <title>Aabaca - Product Manager, Architect & Full-Stack Developer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
+        :root {
+            --bg-primary: #f8fafc;
+            --bg-secondary: #ffffff;
+            --text-primary: #0f172a;
+            --text-secondary: #475569;
+            --accent-color: #009e86;
+            --accent-light: #e6f6f4;
+            --card-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.04), 0 1px 3px 0 rgba(15, 23, 42, 0.02);
+            --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
             line-height: 1.6;
-            color: #333;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Sticky Navbar */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(15, 23, 42, 0.05);
+            transition: var(--transition-smooth);
+        }
+
+        .nav-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Outfit', sans-serif;
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--text-primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-dot {
+            width: 8px;
+            height: 8px;
+            background-color: var(--accent-color);
+            border-radius: 50%;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-secondary);
+            font-weight: 550;
+            font-size: 15px;
+            transition: var(--transition-smooth);
+            position: relative;
+            padding: 5px 0;
+        }
+
+        nav a:hover, nav a.active {
+            color: var(--accent-color);
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--accent-color);
+            transition: var(--transition-smooth);
+        }
+
+        nav a:hover::after, nav a.active::after {
+            width: 100%;
+        }
+
+        .btn-contact {
+            background-color: var(--accent-color);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            box-shadow: 0 4px 14px rgba(0, 158, 134, 0.2);
+            transition: var(--transition-smooth);
+        }
+
+        .btn-contact:hover {
+            background-color: #008772;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 158, 134, 0.3);
+            color: white;
+        }
+
+        /* Hero Section */
+        .hero {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 80px 20px 60px 20px;
+            display: grid;
+            grid-template-columns: 320px 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-image-container {
+            position: relative;
+            width: 320px;
+            height: 320px;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: var(--card-shadow);
+            border: 4px solid var(--bg-secondary);
+            transition: var(--transition-smooth);
+        }
+
+        .hero-image-container:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.12);
+        }
+
+        .hero-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .hero-content h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 48px;
+            font-weight: 800;
+            line-height: 1.15;
+            margin-bottom: 15px;
+            color: var(--text-primary);
+        }
+
+        .highlight {
+            color: var(--accent-color);
+            position: relative;
+        }
+
+        .hero-subtitle {
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--text-secondary);
+            margin-bottom: 25px;
+        }
+
+        .hero-description {
+            font-size: 16px;
+            color: var(--text-secondary);
+            margin-bottom: 35px;
+            max-width: 650px;
+        }
+
+        .tag-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tag {
+            background-color: var(--accent-light);
+            color: var(--accent-color);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+        }
+
+        /* Pillars Section */
+        .section-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 80px 20px;
+        }
+
+        .section-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 32px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 15px;
+            color: var(--text-primary);
+        }
+
+        .section-subtitle {
+            font-size: 16px;
+            color: var(--text-secondary);
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 50px auto;
+        }
+
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .pillar-card {
+            background-color: var(--bg-secondary);
+            padding: 40px 30px;
+            border-radius: 20px;
+            box-shadow: var(--card-shadow);
+            border: 1px solid rgba(15, 23, 42, 0.02);
+            transition: var(--transition-smooth);
+            text-align: center;
+        }
+
+        .pillar-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(0, 158, 134, 0.15);
+        }
+
+        .pillar-icon {
+            width: 60px;
+            height: 60px;
+            background-color: var(--accent-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px auto;
+            color: var(--accent-color);
+        }
+
+        .pillar-icon svg {
+            width: 28px;
+            height: 28px;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .pillar-card h3 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: var(--text-primary);
+        }
+
+        .pillar-card p {
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+
+        /* Expertise Grid */
+        .expertise-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .expertise-card {
+            background-color: var(--bg-secondary);
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: var(--card-shadow);
+            border: 1px solid rgba(15, 23, 42, 0.02);
+            display: flex;
+            gap: 20px;
+            transition: var(--transition-smooth);
+        }
+
+        .expertise-card:hover {
+            transform: translateY(-3px);
+            border-color: rgba(0, 158, 134, 0.15);
+        }
+
+        .expertise-icon {
+            width: 50px;
+            height: 50px;
+            background-color: #f1f5f9;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-color);
+            flex-shrink: 0;
+            transition: var(--transition-smooth);
+        }
+
+        .expertise-card:hover .expertise-icon {
+            background-color: var(--accent-light);
+        }
+
+        .expertise-info h3 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: var(--text-primary);
+        }
+
+        .expertise-info p {
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+
+        /* Featured App Section */
+        .featured-app-card {
+            background-color: var(--bg-secondary);
+            border-radius: 24px;
+            box-shadow: var(--card-shadow);
+            padding: 50px;
+            border: 1px solid rgba(15, 23, 42, 0.02);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .app-visual-wrapper {
+            background: radial-gradient(circle at 30% 20%, #2a2a35, #111116);
+            border-radius: 20px;
+            aspect-ratio: 16/9;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            box-shadow: 0 20px 40px -20px rgba(0,0,0,0.3);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .app-glowing-eyes {
+            display: flex;
+            gap: 40px;
+        }
+
+        .app-eye {
+            width: 35px;
+            height: 35px;
+            background: #00FFCC;
+            border-radius: 50%;
+            box-shadow: 0 0 20px #00FFCC;
+            position: relative;
+            animation: appBlink 4s infinite;
+        }
+
+        .app-eye::after {
+            content: '';
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background: white;
+            border-radius: 50%;
+            top: 6px;
+            left: 6px;
+        }
+
+        @keyframes appBlink {
+            0%, 90%, 100% { transform: scaleY(1); }
+            95% { transform: scaleY(0.1); }
+        }
+
+        .app-info h3 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 26px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: var(--text-primary);
+        }
+
+        .app-info p {
+            font-size: 15px;
+            color: var(--text-secondary);
+            margin-bottom: 25px;
+        }
+
+        .app-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn-secondary {
+            border: 1px solid #cbd5e1;
+            color: var(--text-secondary);
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition-smooth);
+            display: inline-block;
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--text-primary);
+            color: var(--text-primary);
+            background-color: rgba(15, 23, 42, 0.01);
+        }
+
+        /* Contact Box */
+        .contact-section-inner {
+            background-color: var(--bg-secondary);
+            border-radius: 24px;
+            padding: 60px;
+            box-shadow: var(--card-shadow);
+            border: 1px solid rgba(15, 23, 42, 0.02);
+            text-align: center;
             max-width: 800px;
             margin: 0 auto;
-            padding: 30px 20px;
-            background-color: #f4f6f8;
         }
-        .container {
-            background-color: #fff;
-            padding: 45px;
-            border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-        }
-        h1 {
-            color: #1a1a1a;
-            border-bottom: 3px solid #009e86;
-            padding-bottom: 12px;
-            margin-bottom: 30px;
+
+        .contact-email {
+            font-family: 'Outfit', sans-serif;
             font-size: 28px;
+            font-weight: 700;
+            color: var(--accent-color);
+            text-decoration: none;
+            margin: 25px 0;
+            display: inline-block;
+            transition: var(--transition-smooth);
         }
-        h2 {
-            color: #009e86;
-            margin-top: 45px;
-            border-bottom: 1px solid #ddd;
-            padding-bottom: 8px;
-            font-size: 22px;
+
+        .contact-email:hover {
+            transform: scale(1.02);
+            color: #008772;
         }
-        h3 {
-            color: #2c3e50;
-            margin-top: 25px;
-            font-size: 16px;
-        }
-        p, li {
-            margin-bottom: 15px;
-            color: #555;
-        }
-        ul {
-            padding-left: 20px;
-            margin-bottom: 20px;
-        }
-        .date {
-            color: #888;
-            font-style: italic;
-            margin-bottom: 35px;
-            display: block;
-        }
-        hr {
-            border: 0;
-            border-top: 1px solid #eee;
-            margin: 50px 0;
-        }
-        .footer {
+
+        /* Footer */
+        footer {
+            background-color: var(--bg-secondary);
+            border-top: 1px solid rgba(15, 23, 42, 0.05);
+            padding: 40px 20px;
             text-align: center;
-            margin-top: 50px;
-            color: #888;
-            font-size: 13px;
         }
-        .contact-box {
-            background-color: #f8f9fa;
-            border-left: 4px solid #009e86;
-            padding: 15px;
-            margin-top: 20px;
-            border-radius: 0 8px 8px 0;
+
+        footer p {
+            font-size: 14px;
+            color: var(--text-secondary);
         }
-        @media (max-width: 600px) {
-            .container {
-                padding: 25px 15px;
+
+        /* Responsive Layouts */
+        @media (max-width: 900px) {
+            .hero {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 40px;
             }
-            h1 { font-size: 24px; }
-            h2 { font-size: 18px; }
+            .hero-image-container {
+                margin: 0 auto;
+            }
+            .tag-container {
+                justify-content: center;
+            }
+            .pillars-grid {
+                grid-template-columns: 1fr;
+            }
+            .expertise-grid {
+                grid-template-columns: 1fr;
+            }
+            .featured-app-card {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
         }
     </style>
 </head>
 <body>
 
-    <div class="container">
-        <h1>RoboFace Legal Agreements</h1>
-        <p>This page contains the official Privacy Policy, Terms & Conditions, and Data Retention Policy for the <strong>RoboFace</strong> mobile application, operated by <strong>PurpleBox Technologies Pvt. Ltd.</strong></p>
-        
-        <nav style="background: #f8f9fa; padding: 15px; border-radius: 8px; margin-bottom: 30px;">
-            <strong style="color: #2c3e50;">Quick Navigation:</strong>
-            <ul style="margin: 5px 0 0 0; padding-left: 20px; display: flex; flex-direction: column; gap: 5px;">
-                <li><a href="#privacy-policy" style="color: #009e86; text-decoration: none; font-weight: 500;">1. Privacy Policy</a></li>
-                <li><a href="#terms-conditions" style="color: #009e86; text-decoration: none; font-weight: 500;">2. Terms & Conditions</a></li>
-                <li><a href="#data-retention" style="color: #009e86; text-decoration: none; font-weight: 500;">3. Data Retention Policy</a></li>
-            </ul>
-        </nav>
-
-        <hr>
-
-        <!-- PRIVACY POLICY -->
-        <h2 id="privacy-policy">1. Privacy Policy</h2>
-        <span class="date">Effective Date: July 2, 2026</span>
-        
-        <h3>1.1 Introduction</h3>
-        <p>At RoboFace, we are committed to protecting your privacy. This Privacy Policy outlines what information we collect, how it is used, and the measures we take to safeguard your data in compliance with Google Play Store Developer Policies, the General Data Protection Regulation (GDPR), and the California Consumer Privacy Act (CCPA).</p>
-
-        <h3>1.2 Audio & Voice Data Processing</h3>
-        <p>RoboFace features real-time conversational AI voice interactions. To enable this, the app requires microphone permission.</p>
-        <ul>
-            <li><strong>Transmission Only:</strong> Your audio is captured and streamed in real-time via Secure WebSockets (TLS-encrypted) to our WebSocket server, which forwards it directly to Google Gemini API for processing.</li>
-            <li><strong>No Storage:</strong> Audio data is strictly ephemeral. It is processed in-memory and immediately discarded after the stream completes. We do not save, record, share, or store your voice audio files on your device or our servers.</li>
-        </ul>
-
-        <h3>1.2.1 Android System Permissions Used</h3>
-        <p>To provide its core functionality, RoboFace requests the following permissions on your device:</p>
-        <ul>
-            <li><strong><code>android.permission.RECORD_AUDIO</code>:</strong> Required to capture voice inputs via your microphone for real-time speech processing and conversation with the AI.</li>
-            <li><strong><code>android.permission.INTERNET</code>:</strong> Required to establish a secure connection with our WebSocket server, query Google Gemini APIs, and fetch Google AdMob advertisements.</li>
-            <li><strong><code>android.permission.MODIFY_AUDIO_SETTINGS</code>:</strong> Required to optimize voice output playback volume and audio routing (e.g. speakerphone/headphones) for character voice output.</li>
-        </ul>
-
-        <h3>1.3 Locally Stored User Settings</h3>
-        <p>The app stores certain configuration files directly on your device's local storage (LocalStorage / Secure App Storage):
-            <ul>
-                <li>Your custom character profiles (name, selected voice, behavioral characteristics).</li>
-                <li>App state settings (e.g., remembered character preferences).</li>
-            </ul>
-            This data remains entirely local to your device and is never sent to our servers.
-        </p>
-
-        <h3>1.4 Google AdMob & Third-Party Advertising</h3>
-        <p>RoboFace displays third-party advertisements using the Google AdMob SDK. AdMob automatically collects certain device and diagnostics data to serve personalized and non-personalized ads, perform analytics, and detect fraudulent activity.</p>
-        <p>Data collected by Google AdMob includes:</p>
-        <ul>
-            <li><strong>Advertising Identifiers:</strong> Google Advertising ID (AAID) or IDFA.</li>
-            <li><strong>Device Details:</strong> Device brand, model, operating system version, and system language.</li>
-            <li><strong>IP Address:</strong> Used for general location estimation (e.g., country or city level).</li>
-            <li><strong>Usage Logs:</strong> Ad impressions, click activity, and app diagnostic logs.</li>
-        </ul>
-        <p>You can manage or opt-out of personalized advertising directly through your Android device settings: <em>Settings &gt; Google &gt; Ads &gt; Opt out of Ads Personalization</em>.</p>
-        <p>For more information, please read <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google's Advertising Policies and Privacy Terms</a>.</p>
-
-        <h3>1.5 Children's Privacy (COPPA & GDPR Compliance)</h3>
-        <p>RoboFace does not knowingly collect, request, or target personal information from children under the age of 13 (or under 16 in the EEA). If you believe a child has provided personal information to us, please contact us immediately so we can remove it from our logs.</p>
-
-        <h3>1.6 No Account Creation / No Personally Identifiable Information (PII)</h3>
-        <p>RoboFace values your privacy and operates on a zero-account model. The app does not require account registration, social media logins, email addresses, phone numbers, or passwords. We do not maintain any user database containing your identity.</p>
-
-        <h3>1.7 No Sale of Personal Data (CCPA Compliance)</h3>
-        <p>We do not sell, rent, trade, or share your personal information. Your voice audio is processed ephemerally, and your custom character configurations are kept strictly local to your device.</p>
-
-        <h3>1.8 GDPR & CCPA Rights</h3>
-        <p>Depending on your location, you hold legal rights regarding your data, including:</p>
-        <ul>
-            <li><strong>Right to Deletion:</strong> You can wipe all local storage data immediately by clearing the app data in Android settings or uninstalling the app.</li>
-            <li><strong>Right to Access & Portability:</strong> Since we do not store personal account info on our servers, all your configurations are locally accessible on your device.</li>
-        </ul>
-
-        <div class="contact-box">
-            <strong>Privacy Support:</strong><br>
-            For privacy inquiries, please contact: <strong>PurpleBox Technologies Pvt. Ltd.</strong><br>
-            Email: <a href="mailto:support@purpleboxtech.com" style="color: #009e86;">support@purpleboxtech.com</a>
+    <!-- Translucent Header -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span>Aabaca</span><span class="logo-dot"></span>
+            </a>
+            <nav>
+                <a href="index.html" class="active">Home</a>
+                <a href="#expertise">Expertise</a>
+                <a href="#featured">Featured Project</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="mailto:aabaca590@gmail.com" class="btn-contact">Email Me</a>
+            </nav>
         </div>
+    </header>
 
-        <hr>
-
-        <!-- TERMS AND CONDITIONS -->
-        <h2 id="terms-conditions">2. Terms & Conditions</h2>
-        <span class="date">Last Updated: July 2, 2026</span>
-
-        <h3>2.1 Acceptance of Terms</h3>
-        <p>By downloading, installing, or using the RoboFace application, you agree to be bound by these Terms & Conditions. If you do not agree, you must immediately uninstall and discontinue use of the app.</p>
-
-        <h3>2.2 Content Accuracy & AI Disclaimer</h3>
-        <p>RoboFace is an Entertainment tool powered by generative artificial intelligence. You acknowledge that:
-            <ul>
-                <li>The robot personalities, dialogs, and voices are generated dynamically.</li>
-                <li>Responses may occasionally be inaccurate, offensive, biased, or incomplete.</li>
-                <li>The AI does not represent the views of PurpleBox Technologies Pvt. Ltd.</li>
-                <li>The app's conversational content must <strong>never</strong> be relied upon as professional medical, legal, financial, or safety advice.</li>
-            </ul>
-        </p>
-
-        <h3>2.3 Acceptable Use</h3>
-        <p>You agree not to use the app to generate or transmit content that is illegal, abusive, defamatory, harassing, or violating third-party intellectual property. You must not attempt to bypass safety filters or jailbreak the robot models.</p>
-
-        <h3>2.4 AdMob Fraud Prevention</h3>
-        <p>You must not perform fraudulent clicks, use automated bots, or artificially inflate ad views within RoboFace. Doing so will result in immediate termination of access.</p>
-
-        <h3>2.5 Indemnification & Limitation of Liability</h3>
-        <p>To the maximum extent permitted by law, PurpleBox Technologies Pvt. Ltd., its directors, and employees shall not be liable for any direct, indirect, incidental, or consequential damages resulting from your use of the application. The app is provided 'AS-IS' and 'AS-AVAILABLE' without any warranties.</p>
-
-        <h3>2.6 Governing Law</h3>
-        <p>These Terms shall be governed by and construed in accordance with the laws of India, without regard to conflicts of law principles. Any legal dispute shall be subject to the exclusive jurisdiction of the courts in Pune, India.</p>
-
-        <hr>
-
-        <!-- DATA RETENTION POLICY -->
-        <h2 id="data-retention">3. Data Retention Policy</h2>
-        <span class="date">Last Updated: July 2, 2026</span>
-
-        <h3>3.1 Voice & Audio Retention</h3>
-        <p>All captured audio data is strictly ephemeral and is processed in-memory for the duration of the WebSocket transmission. Once Google Gemini finishes returning a response, all audio data segments are permanently deleted from system memory. No audio logs are retained on our servers.</p>
-
-        <h3>3.2 Local App Data Retention</h3>
-        <p>All user configurations (such as saved custom characters and app settings) are retained locally on your device indefinitely. This data is not backed up on our servers.</p>
-
-        <h3>3.3 Deletion Instructions</h3>
-        <p>You have full, permanent control to delete your stored information:</p>
-        <ul>
-            <li><strong>Clear App Data:</strong> Open Android Settings &gt; Apps &gt; RoboFace &gt; Storage &gt; <em>Clear Data</em>. This wipes all configurations and resets the app state.</li>
-            <li><strong>Uninstalling the App:</strong> Uninstalling the application automatically deletes all local storage data associated with the app from the device.</li>
-        </ul>
-
-        <div class="footer">
-            &copy; 2026, PurpleBox Technologies Pvt. Ltd. All rights reserved.
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-image-container">
+            <img src="rhino_avatar.jpg" alt="Aabaca Rhino Portrait" class="hero-image">
         </div>
-    </div>
+        <div class="hero-content">
+            <div class="tag-container" style="margin-bottom: 20px;">
+                <span class="tag">Product Manager</span>
+                <span class="tag">Software Architect</span>
+                <span class="tag">Full-Stack Engineer</span>
+            </div>
+            <h1>Hi, I'm <span class="highlight">Aabaca</span>.</h1>
+            <p class="hero-subtitle">Engineering high-performance software architectures and consumer solutions.</p>
+            <p class="hero-description">
+                I am a veteran software product manager, architect, and developer with over <strong>20 years of experience</strong> building robust enterprise and consumer applications. I design software from the ground up, turning advanced engineering concepts into engaging, secure, and useful user experiences.
+            </p>
+            <div class="tag-container">
+                <span class="tag" style="background-color: #f1f5f9; color: var(--text-secondary);">20+ Years Experience</span>
+                <span class="tag" style="background-color: #f1f5f9; color: var(--text-secondary);">Applied AI Focus</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pillars Section -->
+    <section class="section-container" style="background-color: var(--bg-secondary); max-width: 100%;">
+        <div style="max-width: 1100px; margin: 0 auto; padding: 0 20px;">
+            <h2 class="section-title">Core Roles</h2>
+            <p class="section-subtitle">Driving software products forward by spanning the entire lifecycle from planning to execution.</p>
+            <div class="pillars-grid">
+                <div class="pillar-card">
+                    <div class="pillar-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M12 6v6l4 2"/></svg>
+                    </div>
+                    <h3>Product Manager</h3>
+                    <p>Defining product roadmaps, aligning user requirements with technical architecture, and overseeing clean, agile development rollouts.</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-icon">
+                        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="9" y1="21" x2="9" y2="9"/><line x1="15" y1="21" x2="15" y2="3"/></svg>
+                    </div>
+                    <h3>Software Architect</h3>
+                    <p>Designing secure, distributed system foundations, optimizing latency, and mapping modular data flows across cloud networks.</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-icon">
+                        <svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="12" y1="2" x2="12" y2="22"/></svg>
+                    </div>
+                    <h3>Full-Stack Developer</h3>
+                    <p>Writing highly performant, type-safe code for backends, APIs, and client-side web components with clean vanilla styling.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section class="section-container" id="expertise">
+        <h2 class="section-title">Technical Expertise</h2>
+        <p class="section-subtitle">A deep, multi-disciplinary engineering foundation constructed over two decades of software development.</p>
+        <div class="expertise-grid">
+            <div class="expertise-card">
+                <div class="expertise-icon">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+                </div>
+                <div class="expertise-info">
+                    <h3>Computer Networking</h3>
+                    <p>Building real-time WebSockets, streaming protocol structures, low-latency API connections, and distributed server communications.</p>
+                </div>
+            </div>
+            <div class="expertise-card">
+                <div class="expertise-icon">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                </div>
+                <div class="expertise-info">
+                    <h3>Information Security</h3>
+                    <p>Enforcing data privacy compliance, encryption standards, TLS channel protection, credentials containment, and secure auth systems.</p>
+                </div>
+            </div>
+            <div class="expertise-card">
+                <div class="expertise-icon">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v6c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 11v6c0 1.66 4 3 9 3s9-1.34 9-3v-6"/></svg>
+                </div>
+                <div class="expertise-info">
+                    <h3>Big Data</h3>
+                    <p>Handling large-scale datastores, structured analytical pipelines, real-time message brokering, and processing architectures.</p>
+                </div>
+            </div>
+            <div class="expertise-card">
+                <div class="expertise-icon">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                </div>
+                <div class="expertise-info">
+                    <h3>Consumer Applications</h3>
+                    <p>Fusing beautiful typography, rich layouts, fluid animations, and highly responsive states into stunning client-side applications.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured App Section -->
+    <section class="section-container" id="featured" style="background-color: var(--bg-secondary); max-width: 100%;">
+        <div style="max-width: 1100px; margin: 0 auto; padding: 0 20px;">
+            <h2 class="section-title">Current Focus: Applied AI</h2>
+            <p class="section-subtitle">Bridging conversational intelligence and cartoon robotics to build fun, interactive consumer products.</p>
+            
+            <div class="featured-app-card">
+                <div class="app-visual-wrapper">
+                    <div class="app-glowing-eyes">
+                        <div class="app-eye"></div>
+                        <div class="app-eye"></div>
+                    </div>
+                </div>
+                <div class="app-info">
+                    <span class="tag" style="margin-bottom: 15px; display: inline-block;">Flagship Product</span>
+                    <h3>RoboFace</h3>
+                    <p>
+                        RoboFace is an interactive mobile app featuring animated neon robot characters with distinct personas. By utilizing real-time voice streaming and Google Gemini generative AI, the app responds dynamically, letting you chat, play, and configure your own AI robot companions.
+                    </p>
+                    <div class="app-links">
+                        <a href="privacy.html" class="btn-contact">Privacy Policy</a>
+                        <a href="mailto:aabaca590@gmail.com" class="btn-secondary">Inquire Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section-container">
+        <div class="contact-section-inner">
+            <h2 class="section-title" style="margin-bottom: 10px;">Get In Touch</h2>
+            <p style="color: var(--text-secondary);">Interested in collaborating on Applied-AI products, network design, or enterprise development?</p>
+            <a href="mailto:aabaca590@gmail.com" class="contact-email">aabaca590@gmail.com</a>
+            <div>
+                <a href="mailto:aabaca590@gmail.com" class="btn-contact" style="padding: 12px 30px;">Send an Email</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Aabaca. All rights reserved. Managed by PurpleBox Technologies Pvt. Ltd.</p>
+    </footer>
 
 </body>
 </html>
