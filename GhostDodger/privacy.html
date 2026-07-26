@@ -3,20 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dodge Ghost - Privacy Policy, Terms & Data Retention Agreement</title>
+    <title>Ghost Dodger - Privacy Policy, Terms & Data Retention Agreement</title>
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         :root {
-            --bg-primary: #0b0f19;
-            --bg-secondary: #131b2e;
-            --text-primary: #f8fafc;
-            --text-secondary: #94a3b8;
-            --accent-color: #00ff66;
-            --accent-light: rgba(0, 255, 102, 0.1);
-            --card-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+            --bg-primary: #f8fafc;
+            --bg-secondary: #ffffff;
+            --text-primary: #0f172a;
+            --text-secondary: #475569;
+            --accent-color: #009e86;
+            --accent-light: #e6f6f4;
+            --card-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.04), 0 1px 3px 0 rgba(15, 23, 42, 0.02);
             --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
@@ -39,10 +39,10 @@
             position: sticky;
             top: 0;
             z-index: 100;
-            background: rgba(11, 15, 25, 0.85);
+            background: rgba(255, 255, 255, 0.8);
             backdrop-filter: blur(12px);
             -webkit-backdrop-filter: blur(12px);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            border-bottom: 1px solid rgba(15, 23, 42, 0.05);
             transition: var(--transition-smooth);
         }
 
@@ -67,11 +67,10 @@
         }
 
         .logo-dot {
-            width: 10px;
-            height: 10px;
+            width: 8px;
+            height: 8px;
             background-color: var(--accent-color);
             border-radius: 50%;
-            box-shadow: 0 0 10px var(--accent-color);
         }
 
         nav {
@@ -94,253 +93,223 @@
             color: var(--accent-color);
         }
 
-        /* Hero Banner */
-        .hero {
-            padding: 80px 20px 40px;
-            text-align: center;
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        .hero h1 {
-            font-family: 'Outfit', sans-serif;
-            font-size: 44px;
-            font-weight: 800;
-            letter-spacing: -0.02em;
-            margin-bottom: 16px;
-            background: linear-gradient(135deg, #ffffff 0%, #a5f3fc 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        .hero p {
-            font-size: 17px;
-            color: var(--text-secondary);
-        }
-
-        /* Container Layout */
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 20px 20px 80px;
-            display: grid;
-            grid-template-columns: 280px 1fr;
-            gap: 40px;
-        }
-
-        /* Sidebar Navigation */
-        .sidebar {
-            position: sticky;
-            top: 90px;
-            height: fit-content;
-            background: var(--bg-secondary);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            border-radius: 16px;
-            padding: 24px;
-            box-shadow: var(--card-shadow);
-        }
-
-        .sidebar-title {
-            font-family: 'Outfit', sans-serif;
-            font-size: 12px;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            color: var(--text-secondary);
-            margin-bottom: 16px;
-            font-weight: 700;
-        }
-
-        .sidebar-menu {
-            list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-        }
-
-        .sidebar-menu a {
-            display: block;
-            padding: 10px 14px;
-            text-decoration: none;
-            color: var(--text-secondary);
-            font-weight: 500;
-            font-size: 14px;
-            border-radius: 8px;
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--accent-color);
             transition: var(--transition-smooth);
         }
 
-        .sidebar-menu a:hover, .sidebar-menu a.active {
-            background-color: var(--accent-light);
-            color: var(--accent-color);
+        nav a:hover::after, nav a.active::after {
+            width: 100%;
         }
 
-        /* Content Area */
-        .content {
-            display: flex;
-            flex-direction: column;
-            gap: 40px;
-        }
-
-        .section-card {
-            background: var(--bg-secondary);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            border-radius: 20px;
-            padding: 40px;
-            box-shadow: var(--card-shadow);
-            scroll-margin-top: 100px;
-        }
-
-        .section-card h2 {
-            font-family: 'Outfit', sans-serif;
-            font-size: 26px;
-            font-weight: 700;
-            margin-bottom: 24px;
-            padding-bottom: 12px;
-            border-bottom: 2px solid var(--accent-light);
-            color: var(--text-primary);
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
-        .section-card h3 {
-            font-family: 'Outfit', sans-serif;
-            font-size: 18px;
+        .btn-contact {
+            background-color: var(--accent-color);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-size: 14px;
             font-weight: 600;
-            margin: 24px 0 12px;
-            color: var(--accent-color);
+            text-decoration: none;
+            box-shadow: 0 4px 14px rgba(0, 158, 134, 0.2);
+            transition: var(--transition-smooth);
         }
 
-        .section-card p, .section-card ul {
+        .btn-contact:hover {
+            background-color: #008772;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 158, 134, 0.3);
+            color: white;
+        }
+
+        /* Content Container */
+        .content-container {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 50px;
+            background-color: var(--bg-secondary);
+            border-radius: 24px;
+            box-shadow: var(--card-shadow);
+            border: 1px solid rgba(15, 23, 42, 0.02);
+        }
+
+        h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin-bottom: 10px;
+        }
+
+        .intro-text {
+            color: var(--text-secondary);
+            font-size: 16px;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            font-family: 'Outfit', sans-serif;
+            color: var(--accent-color);
+            margin-top: 45px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid rgba(15, 23, 42, 0.05);
+            padding-bottom: 8px;
+            font-size: 22px;
+        }
+
+        h3 {
+            font-family: 'Outfit', sans-serif;
+            color: var(--text-primary);
+            margin-top: 25px;
+            margin-bottom: 10px;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        p, li {
+            margin-bottom: 15px;
             color: var(--text-secondary);
             font-size: 15px;
-            margin-bottom: 16px;
         }
 
-        .section-card ul {
+        ul {
             padding-left: 20px;
+            margin-bottom: 20px;
         }
 
-        .section-card li {
-            margin-bottom: 8px;
+        .date {
+            color: #888;
+            font-style: italic;
+            margin-bottom: 30px;
+            display: block;
+            font-size: 14px;
+        }
+
+        .contact-box {
+            background-color: var(--accent-light);
+            border-left: 4px solid var(--accent-color);
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 0 12px 12px 0;
+        }
+
+        .contact-box a {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-box a:hover {
+            color: #008772;
+            text-decoration: underline;
         }
 
         /* Footer */
         footer {
-            border-top: 1px solid rgba(255, 255, 255, 0.08);
-            background: var(--bg-secondary);
+            background-color: var(--bg-secondary);
+            border-top: 1px solid rgba(15, 23, 42, 0.05);
             padding: 40px 20px;
             text-align: center;
-            color: var(--text-secondary);
+        }
+
+        footer p {
             font-size: 14px;
+            color: var(--text-secondary);
         }
 
-        footer a {
-            color: var(--accent-color);
-            text-decoration: none;
-        }
-
-        @media (max-width: 850px) {
-            .container {
-                grid-template-columns: 1fr;
+        /* Responsive */
+        @media (max-width: 600px) {
+            .content-container {
+                padding: 30px 20px;
+                margin: 20px 10px;
             }
-
-            .sidebar {
-                display: none;
-            }
+            h1 { font-size: 26px; }
+            h2 { font-size: 18px; }
         }
     </style>
 </head>
 <body>
 
+    <!-- Translucent Header -->
     <header>
         <div class="nav-container">
-            <a href="#" class="logo">
-                <span class="logo-dot"></span>
-                Dodge Ghost
+            <a href="../index.html" class="logo">
+                <span>Aabaca</span><span class="logo-dot"></span>
             </a>
             <nav>
-                <a href="#privacy">Privacy</a>
-                <a href="#terms">Terms</a>
-                <a href="#retention">Data Retention</a>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#expertise">Expertise</a>
+                <a href="../index.html#featured">Featured Project</a>
+                <a href="privacy.html" class="active">Privacy Policy</a>
+                <a href="mailto:aabaca590@gmail.com" class="btn-contact">Email Me</a>
             </nav>
         </div>
     </header>
 
-    <div class="hero">
-        <h1>Legal & Privacy Agreement</h1>
-        <p>Comprehensive Documentation for Dodge Ghost App</p>
-    </div>
+    <!-- Main Content Container -->
+    <main class="content-container">
+        <h1>Ghost Dodger Legal Agreements</h1>
+        <p class="intro-text">This page contains the official Privacy Policy, Terms & Conditions, and Data Retention Policy for the <strong>Ghost Dodger</strong> mobile application, operated by <strong>Aabaca</strong>.</p>
 
-    <div class="container">
-        <aside class="sidebar">
-            <div class="sidebar-title">On This Page</div>
-            <ul class="sidebar-menu">
-                <li><a href="#privacy" class="active">1. Privacy Policy</a></li>
-                <li><a href="#terms">2. Terms & Conditions</a></li>
-                <li><a href="#retention">3. Data Retention Policy</a></li>
-                <li><a href="#contact">4. Contact Information</a></li>
-            </ul>
-        </aside>
+        <!-- 1. PRIVACY POLICY -->
+        <h2 id="privacy">1. Privacy Policy</h2>
+        <span class="date">Effective Date: July 2026</span>
+        
+        <p>Welcome to <strong>Ghost Dodger</strong>. We respect your privacy and are committed to protecting any information generated through your use of our mobile application.</p>
 
-        <main class="content">
-            <!-- 1. PRIVACY POLICY -->
-            <section id="privacy" class="section-card">
-                <h2>1. Privacy Policy</h2>
-                <p><strong>Effective Date:</strong> July 2026</p>
+        <h3>Information We Collect</h3>
+        <ul>
+            <li><strong>Personal Data:</strong> We do not collect personally identifiable information (such as your name, physical address, or phone number).</li>
+            <li><strong>Device & Usage Data:</strong> Automatically collected parameters including device model, operating system version, gameplay progress, scores, and unidentifiable metrics.</li>
+            <li><strong>AdMob Advertising Data:</strong> Google AdMob service may collect anonymized advertising IDs and system logs to serve non-intrusive advertisements.</li>
+        </ul>
 
-                <p>Welcome to <strong>Dodge Ghost</strong>. We respect your privacy and are committed to protecting any information generated through your use of our mobile application.</p>
+        <h3>Use of Information</h3>
+        <p>Information collected is used strictly to maintain game state, store local achievements, display localized advertisements, and analyze non-personal metrics to optimize game balance.</p>
 
-                <h3>Information We Collect</h3>
-                <ul>
-                    <li><strong>Personal Data:</strong> We do not collect personally identifiable information (such as your name, physical address, or phone number).</li>
-                    <li><strong>Device & Usage Data:</strong> Automatically collected parameters including device model, operating system version, gameplay progress, scores, and unidentifiable metrics.</li>
-                    <li><strong>AdMob Advertising Data:</strong> Google AdMob service may collect anonymized advertising IDs and system logs to serve non-intrusive advertisements.</li>
-                </ul>
+        <hr>
 
-                <h3>Use of Information</h3>
-                <p>Information collected is used strictly to maintain game state, store local achievements, display localized advertisements, and analyze non-personal metrics to optimize game balance.</p>
-            </section>
+        <!-- 2. TERMS & CONDITIONS -->
+        <h2 id="terms">2. Terms & Conditions</h2>
+        
+        <h3>Agreement to Terms</h3>
+        <p>By installing or playing Ghost Dodger, you agree to comply with these terms. If you do not agree, please uninstall the app immediately.</p>
 
-            <!-- 2. TERMS & CONDITIONS -->
-            <section id="terms" class="section-card">
-                <h2>2. Terms & Conditions</h2>
-                
-                <h3>Agreement to Terms</h3>
-                <p>By installing or playing Dodge Ghost, you agree to comply with these terms. If you do not agree, please uninstall the app immediately.</p>
+        <h3>Intellectual Property</h3>
+        <p>All graphics, sound effects, level design, character code, and branding assets are the exclusive intellectual property of Ghost Dodger Developers.</p>
 
-                <h3>Intellectual Property</h3>
-                <p>All graphics, sound effects, level design, character code, and branding assets are the exclusive intellectual property of Dodge Ghost Developers.</p>
+        <h3>Prohibited Conduct</h3>
+        <ul>
+            <li>Modifying, decompiling, or reverse-engineering game binaries.</li>
+            <li>Exploiting automated scripts, bots, or memory hacks.</li>
+            <li>Attempting to bypass security or ad verification mechanisms.</li>
+        </ul>
 
-                <h3>Prohibited Conduct</h3>
-                <ul>
-                    <li>Modifying, decompiling, or reverse-engineering game binaries.</li>
-                    <li>Exploiting automated scripts, bots, or memory hacks.</li>
-                    <li>Attempting to bypass security or ad verification mechanisms.</li>
-                </ul>
-            </section>
+        <hr>
 
-            <!-- 3. DATA RETENTION POLICY -->
-            <section id="retention" class="section-card">
-                <h2>3. Data Retention Policy</h2>
+        <!-- 3. DATA RETENTION POLICY -->
+        <h2 id="retention">3. Data Retention Policy</h2>
 
-                <h3>Local Storage & Cloud Backups</h3>
-                <p>All player progress, scores, and unlocked items are saved locally on your device. Backup mechanisms respect device settings (auto-backup disabled for privacy).</p>
+        <h3>Local Storage & Cloud Backups</h3>
+        <p>All player progress, scores, and unlocked items are saved locally on your device. Backup mechanisms respect device settings (auto-backup disabled for privacy).</p>
 
-                <h3>Data Deletion Request</h3>
-                <p>Since we do not maintain central user accounts, uninstalling the app permanently removes all local data. To request manual removal of any support communication data, contact us via email.</p>
-            </section>
+        <h3>Data Deletion Request</h3>
+        <p>Since we do not maintain central user accounts, uninstalling the app permanently removes all local data. To request manual removal of any support communication data, contact us via email.</p>
 
-            <!-- 4. CONTACT INFORMATION -->
-            <section id="contact" class="section-card">
-                <h2>4. Contact Us</h2>
-                <p>If you have any questions or feedback regarding our legal policies, please reach out to our team at:</p>
-                <p><strong>Email:</strong> <a href="mailto:aabaca590@gmail.com" style="color: var(--accent-color);">aabaca590@gmail.com</a></p>
-            </section>
-        </main>
-    </div>
+        <div class="contact-box">
+            <strong>Privacy Support:</strong><br>
+            For privacy inquiries, please contact: <a href="mailto:aabaca590@gmail.com">aabaca590@gmail.com</a>
+        </div>
+    </main>
 
+    <!-- Footer -->
     <footer>
-        <p>&copy; 2026 Dodge Ghost. All rights reserved. | Contact: <a href="mailto:aabaca590@gmail.com">aabaca590@gmail.com</a></p>
+        <p>&copy; 2026 Ghost Dodger. All rights reserved. | Contact: <a href="mailto:aabaca590@gmail.com">aabaca590@gmail.com</a></p>
     </footer>
 
 </body>

@@ -394,6 +394,81 @@
             95% { transform: scaleY(0.1); }
         }
 
+        .ghost-layer {
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            overflow: hidden;
+            border-radius: 20px;
+            pointer-events: none;
+        }
+
+        .ghost-img {
+            position: absolute;
+            opacity: 0.95;
+            filter: drop-shadow(0 0 25px rgba(255, 255, 255, 0.9)) brightness(1.3);
+            z-index: 5;
+        }
+
+        .ghost-1 {
+            width: 70px;
+            animation: floatGhost1 12s infinite linear;
+        }
+
+        .ghost-2 {
+            width: 50px;
+            animation: floatGhost2 15s infinite linear;
+        }
+
+        .ghost-3 {
+            width: 90px;
+            animation: floatGhost3 20s infinite linear;
+        }
+        
+        .ghost-4 {
+            width: 65px;
+            animation: floatGhost4 18s infinite linear;
+        }
+        
+        .ghost-5 {
+            width: 55px;
+            animation: floatGhost5 14s infinite linear;
+        }
+
+        @keyframes floatGhost1 {
+            0% { transform: translate(-100px, 300px) scale(0.8); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translate(500px, -50px) scale(1.2); opacity: 0; }
+        }
+
+        @keyframes floatGhost2 {
+            0% { transform: translate(500px, 150px) scale(1); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translate(-100px, 50px) scale(0.7); opacity: 0; }
+        }
+
+        @keyframes floatGhost3 {
+            0% { transform: translate(250px, -100px) scale(0.9); opacity: 0; }
+            10% { opacity: 0.9; }
+            90% { opacity: 0.9; }
+            100% { transform: translate(50px, 400px) scale(1.1); opacity: 0; }
+        }
+
+        @keyframes floatGhost4 {
+            0% { transform: translate(-100px, 0px) scale(1); opacity: 0; }
+            10% { opacity: 0.95; }
+            90% { opacity: 0.95; }
+            100% { transform: translate(450px, 350px) scale(0.9); opacity: 0; }
+        }
+
+        @keyframes floatGhost5 {
+            0% { transform: translate(400px, -100px) scale(1.1); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translate(-100px, 300px) scale(0.8); opacity: 0; }
+        }
+
         .app-info h3 {
             font-family: 'Outfit', sans-serif;
             font-size: 26px;
@@ -616,10 +691,10 @@
     <!-- Featured App Section -->
     <section class="section-container" id="featured" style="background-color: var(--bg-secondary); max-width: 100%;">
         <div style="max-width: 1100px; margin: 0 auto; padding: 0 20px;">
-            <h2 class="section-title">Current Focus: Applied AI</h2>
-            <p class="section-subtitle">Bridging conversational intelligence and cartoon robotics to build fun, interactive consumer products.</p>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">Bridging conversational intelligence and cartoon robotics, and building fun, interactive games.</p>
             
-            <div class="featured-app-card">
+            <div class="featured-app-card" style="margin-bottom: 40px;">
                 <div class="app-visual-wrapper">
                     <div class="app-glowing-eyes">
                         <div class="app-eye"></div>
@@ -627,13 +702,36 @@
                     </div>
                 </div>
                 <div class="app-info">
-                    <span class="tag" style="margin-bottom: 15px; display: inline-block;">Flagship Product</span>
+                    <span class="tag" style="margin-bottom: 15px; display: inline-block;">Flagship AI Product</span>
                     <h3>RoboFace</h3>
                     <p>
                         RoboFace is an interactive mobile app featuring animated neon robot characters with distinct personas. By utilizing real-time voice streaming and Google Gemini generative AI, the app responds dynamically, letting you chat, play, and configure your own AI robot companions.
                     </p>
                     <div class="app-links">
                         <a href="privacy.html" class="btn-contact">Privacy Policy</a>
+                        <a href="mailto:aabaca590@gmail.com" class="btn-secondary">Inquire Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="featured-app-card">
+                <div class="app-visual-wrapper" style="background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);">
+                    <div class="ghost-layer">
+                        <img src="res/GhostDodger/ghost_normal.png" class="ghost-img ghost-1" alt="Ghost">
+                        <img src="res/GhostDodger/ghost_fast.png" class="ghost-img ghost-2" alt="Ghost">
+                        <img src="res/GhostDodger/ghost_big.png" class="ghost-img ghost-3" alt="Ghost">
+                        <img src="res/GhostDodger/ghost_zigzag.png" class="ghost-img ghost-4" alt="Ghost">
+                        <img src="res/GhostDodger/ghost_phasing.png" class="ghost-img ghost-5" alt="Ghost">
+                    </div>
+                </div>
+                <div class="app-info">
+                    <span class="tag" style="margin-bottom: 15px; display: inline-block; background-color: #fef08a; color: #854d0e;">New Release</span>
+                    <h3>Ghost Dodger</h3>
+                    <p>
+                        A fun and exciting Dodging game where an elf must escape all the ghosts and collect treasure.
+                    </p>
+                    <div class="app-links">
+                        <a href="GhostDodger/privacy.html" class="btn-contact">Privacy Policy</a>
                         <a href="mailto:aabaca590@gmail.com" class="btn-secondary">Inquire Details</a>
                     </div>
                 </div>
