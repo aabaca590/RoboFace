@@ -571,6 +571,47 @@
                 gap: 30px;
             }
         }
+
+        /* Country Stack Animation Styles */
+        .stack-layer {
+            display: flex;
+            flex-direction: column-reverse;
+            align-items: center;
+            gap: 8px;
+            width: 100%;
+            height: 100%;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .stack-block {
+            height: 28px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 700;
+            color: white;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+            letter-spacing: 0.5px;
+            transition: transform 0.3s ease;
+        }
+
+        .stack-b1 { width: 70%; background: linear-gradient(90deg, #3a7bd5, #3a6073); animation: stackWobble1 4s ease-in-out infinite; }
+        .stack-b2 { width: 60%; background: linear-gradient(90deg, #11998e, #38ef7d); animation: stackWobble2 4s ease-in-out infinite 0.5s; }
+        .stack-b3 { width: 50%; background: linear-gradient(90deg, #fc4a1a, #f7b733); animation: stackWobble1 4s ease-in-out infinite 1s; }
+        .stack-b4 { width: 40%; background: linear-gradient(90deg, #ee0979, #ff6a00); animation: stackWobble2 4s ease-in-out infinite 1.5s; }
+
+        @keyframes stackWobble1 {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-4px) rotate(1.5deg); }
+        }
+
+        @keyframes stackWobble2 {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-4px) rotate(-1.5deg); }
+        }
     </style>
 </head>
 <body>
@@ -714,7 +755,7 @@
                 </div>
             </div>
 
-            <div class="featured-app-card">
+            <div class="featured-app-card" style="margin-bottom: 40px;">
                 <div class="app-visual-wrapper" style="background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);">
                     <div class="ghost-layer">
                         <img src="res/GhostDodger/ghost_normal.png" class="ghost-img ghost-1" alt="Ghost">
@@ -725,13 +766,35 @@
                     </div>
                 </div>
                 <div class="app-info">
-                    <span class="tag" style="margin-bottom: 15px; display: inline-block; background-color: #fef08a; color: #854d0e;">New Release</span>
+                    <span class="tag" style="margin-bottom: 15px; display: inline-block; background-color: #fef08a; color: #854d0e;">Featured Game</span>
                     <h3>Ghost Dodger</h3>
                     <p>
                         A fun and exciting Dodging game where an elf must escape all the ghosts and collect treasure.
                     </p>
                     <div class="app-links">
                         <a href="GhostDodger/privacy.html" class="btn-contact">Privacy Policy</a>
+                        <a href="mailto:aabaca590@gmail.com" class="btn-secondary">Inquire Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="featured-app-card">
+                <div class="app-visual-wrapper" style="background: linear-gradient(135deg, #1e1b4b, #312e81, #4338ca);">
+                    <div class="stack-layer">
+                        <div class="stack-block stack-b4">JAPAN 🇯🇵</div>
+                        <div class="stack-block stack-b3">BRAZIL 🇧🇷</div>
+                        <div class="stack-block stack-b2">FRANCE 🇫🇷</div>
+                        <div class="stack-block stack-b1">CANADA 🇨🇦</div>
+                    </div>
+                </div>
+                <div class="app-info">
+                    <span class="tag" style="margin-bottom: 15px; display: inline-block; background-color: var(--accent-light); color: var(--accent-color);">New Release</span>
+                    <h3>Country Stack</h3>
+                    <p>
+                        A fun, casual stacking mobile game offering high-energy entertainment and exciting geography trivia challenges. Test your stacking precision while discovering facts about countries around the world.
+                    </p>
+                    <div class="app-links">
+                        <a href="CountryStack/privacy.html" class="btn-contact">Privacy Policy</a>
                         <a href="mailto:aabaca590@gmail.com" class="btn-secondary">Inquire Details</a>
                     </div>
                 </div>

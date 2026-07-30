@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country Stack - Privacy Policy, Terms & Data Retention Agreement</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #f8fafc;
+            --bg-secondary: #ffffff;
+            --text-primary: #0f172a;
+            --text-secondary: #475569;
+            --accent-color: #009e86;
+            --accent-light: #e6f6f4;
+            --card-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.04), 0 1px 3px 0 rgba(15, 23, 42, 0.02);
+            --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Sticky Navbar */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(15, 23, 42, 0.05);
+            transition: var(--transition-smooth);
+        }
+
+        .nav-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Outfit', sans-serif;
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--text-primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-dot {
+            width: 8px;
+            height: 8px;
+            background-color: var(--accent-color);
+            border-radius: 50%;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-secondary);
+            font-weight: 550;
+            font-size: 15px;
+            transition: var(--transition-smooth);
+            position: relative;
+            padding: 5px 0;
+        }
+
+        nav a:hover, nav a.active {
+            color: var(--accent-color);
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--accent-color);
+            transition: var(--transition-smooth);
+        }
+
+        nav a:hover::after, nav a.active::after {
+            width: 100%;
+        }
+
+        .btn-contact {
+            background-color: var(--accent-color);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            box-shadow: 0 4px 14px rgba(0, 158, 134, 0.2);
+            transition: var(--transition-smooth);
+        }
+
+        .btn-contact:hover {
+            background-color: #008772;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 158, 134, 0.3);
+            color: white;
+        }
+
+        /* Content Container */
+        .content-container {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 50px;
+            background-color: var(--bg-secondary);
+            border-radius: 24px;
+            box-shadow: var(--card-shadow);
+            border: 1px solid rgba(15, 23, 42, 0.02);
+        }
+
+        h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin-bottom: 10px;
+        }
+
+        .intro-text {
+            color: var(--text-secondary);
+            font-size: 16px;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            font-family: 'Outfit', sans-serif;
+            color: var(--accent-color);
+            margin-top: 45px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid rgba(15, 23, 42, 0.05);
+            padding-bottom: 8px;
+            font-size: 22px;
+        }
+
+        h3 {
+            font-family: 'Outfit', sans-serif;
+            color: var(--text-primary);
+            margin-top: 25px;
+            margin-bottom: 10px;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        p, li {
+            margin-bottom: 15px;
+            color: var(--text-secondary);
+            font-size: 15px;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        .date {
+            color: #888;
+            font-style: italic;
+            margin-bottom: 30px;
+            display: block;
+            font-size: 14px;
+        }
+
+        .contact-box {
+            background-color: var(--accent-light);
+            border-left: 4px solid var(--accent-color);
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 0 12px 12px 0;
+        }
+
+        .contact-box a {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-box a:hover {
+            color: #008772;
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--bg-secondary);
+            border-top: 1px solid rgba(15, 23, 42, 0.05);
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        footer p {
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .content-container {
+                padding: 30px 20px;
+                margin: 20px 10px;
+            }
+            h1 { font-size: 26px; }
+            h2 { font-size: 18px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Translucent Header -->
+    <header>
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <span>Aabaca</span><span class="logo-dot"></span>
+            </a>
+            <nav>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#expertise">Expertise</a>
+                <a href="../index.html#featured">Featured Project</a>
+                <a href="privacy.html" class="active">Privacy Policy</a>
+                <a href="mailto:aabaca590@gmail.com" class="btn-contact">Email Me</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="content-container">
+        <h1>Country Stack Legal Agreements</h1>
+        <p class="intro-text">This page contains the official Privacy Policy, Terms & Conditions, and Data Retention Policy for the <strong>Country Stack</strong> mobile application, operated by <strong>Aabaca</strong>.</p>
+
+        <!-- 1. PRIVACY POLICY -->
+        <h2 id="privacy">1. Privacy Policy</h2>
+        <span class="date">Effective Date: July 2026</span>
+        
+        <p>Welcome to <strong>Country Stack</strong>. We respect your privacy and are committed to protecting any information generated through your use of our mobile application.</p>
+
+        <h3>Information We Collect</h3>
+        <ul>
+            <li><strong>Personal Data:</strong> We do not collect personally identifiable information (such as your name, physical address, or phone number).</li>
+            <li><strong>Device & Usage Data:</strong> Automatically collected parameters including device model, operating system version, gameplay progress, scores, and unidentifiable metrics.</li>
+            <li><strong>AdMob Advertising Data:</strong> Google AdMob service may collect anonymized advertising IDs and system logs to serve non-intrusive advertisements.</li>
+        </ul>
+
+        <h3>Use of Information</h3>
+        <p>Information collected is used strictly to maintain game state, store local achievements, display localized advertisements, and analyze non-personal metrics to optimize game balance.</p>
+
+        <hr>
+
+        <!-- 2. TERMS & CONDITIONS -->
+        <h2 id="terms">2. Terms & Conditions</h2>
+        
+        <h3>Agreement to Terms</h3>
+        <p>By installing or playing Country Stack, you agree to comply with these terms. If you do not agree, please uninstall the app immediately.</p>
+
+        <h3>Intellectual Property</h3>
+        <p>All graphics, sound effects, level design, character code, and branding assets are the exclusive intellectual property of Country Stack Developers.</p>
+
+        <h3>Prohibited Conduct</h3>
+        <ul>
+            <li>Modifying, decompiling, or reverse-engineering game binaries.</li>
+            <li>Exploiting automated scripts, bots, or memory hacks.</li>
+            <li>Attempting to bypass security or ad verification mechanisms.</li>
+        </ul>
+
+        <hr>
+
+        <!-- 3. DATA RETENTION POLICY -->
+        <h2 id="retention">3. Data Retention Policy</h2>
+
+        <h3>Local Storage & Cloud Backups</h3>
+        <p>All player progress, scores, and unlocked items are saved locally on your device. Backup mechanisms respect device settings (auto-backup disabled for privacy).</p>
+
+        <h3>Data Deletion Request</h3>
+        <p>Since we do not maintain central user accounts, uninstalling the app permanently removes all local data. To request manual removal of any support communication data, contact us via email.</p>
+
+        <div class="contact-box">
+            <strong>Privacy Support:</strong><br>
+            For privacy inquiries, please contact: <a href="mailto:aabaca590@gmail.com">aabaca590@gmail.com</a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Country Stack. All rights reserved. | Contact: <a href="mailto:aabaca590@gmail.com">aabaca590@gmail.com</a></p>
+    </footer>
+
+</body>
+</html>
